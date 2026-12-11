@@ -12,7 +12,6 @@
   <a href="mailto:vidalrafaelbaldoni@gmail.com"><img src="assets/botao-email.svg" height="48" alt="E-mail"></a>
 </p>
 
-<p align="center"><sub>Jovem aprendiz de TI na <b>Eucatex</b> · Estudante de Análise e Desenvolvimento de Sistemas no <b>CEUNSP</b></sub></p>
 
 <br><br>
 
