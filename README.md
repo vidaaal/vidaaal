@@ -62,13 +62,13 @@
 
 <img src="assets/titulo-cases.svg" width="100%" alt="processos reais">
 
-<sub>Fluxos em que venho trabalhando na Lecom. Cada relato mostra o propósito e a estrutura geral, sem dados ou detalhes internos da empresa.</sub>
+<sub>Experiências em análise, modelagem, implantação e sustentação de processos corporativos, apresentadas de forma generalizada para preservar a confidencialidade das informações.</sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <sub>IMPLANTAÇÃO E SUSTENTAÇÃO</sub>
-      <h3>Gestão de frota</h3>
+      <h3>Gestão de Ativos Corporativos</h3>
       <sub>Digitalização de processos de gestão de veículos corporativos, envolvendo desenvolvimento de formulários, validações, automações e integração de dados.</sub>
       <br><br>
       <code>Lecom</code> <code>BPMN</code> <code>Integrações</code>
@@ -76,7 +76,7 @@
     </td>
     <td width="50%" valign="top">
       <sub>IMPLANTAÇÃO E SUSTENTAÇÃO</sub>
-      <h3>Solicitação de investimentos</h3>
+      <h3>Automação de Processos Financeiros</h3>
       <sub>Estruturação e evolução de workflows voltados à gestão de investimentos, contemplando regras de negócio, fluxos de aprovação e automações.</sub>
       <br><br>
       <code>Lecom</code> <code>BPMN</code> <code>Workflow</code>
@@ -86,7 +86,7 @@
   <tr>
     <td width="50%" valign="top">
       <sub>PROCESSOS E INDICADORES</sub>
-      <h3>Acesso à rede e sistemas</h3>
+      <h3>Governança de Acessos</h3>
       <sub>Padronização de processos de concessão de acessos corporativos, com foco em organização, rastreabilidade e acompanhamento de solicitações.</sub>
       <br><br>
       <code>Lecom</code> <code>BPMN</code> <code>Governança de TI</code>
@@ -94,7 +94,7 @@
     </td>
     <td width="50%" valign="top">
       <sub>MODELAGEM E VALIDAÇÃO</sub>
-      <h3>Itens para exportação</h3>
+      <h3>Gestão de Processos Industriais</h3>
       <sub>Estruturação de processos industriais envolvendo diferentes áreas de negócio, com foco na padronização de informações, validações e automatização de atividades.</sub>
       <br><br>
       <code>Lecom</code> <code>BPMN</code> <code>Regras de negócio</code>
@@ -104,7 +104,7 @@
   <tr>
     <td width="50%" valign="top">
       <sub>IMPLANTAÇÃO E SUSTENTAÇÃO</sub>
-      <h3>Cadastro de kits porta</h3>
+      <h3>Automação de Dados Mestres</h3>
       <sub>Digitalização de processos de cadastro de produtos, contemplando formulários estruturados, regras de negócio e fluxos de validação.</sub>
       <br><br>
       <code>Lecom</code> <code>BPMN</code> <code>Automação</code>
@@ -112,7 +112,7 @@
     </td>
     <td width="50%" valign="top">
       <sub>IMPLANTAÇÃO E EVOLUÇÃO</sub>
-      <h3>Ponto em serviço externo</h3>
+      <h3>Digitalização de Rotinas Administrativas</h3>
       <sub>Digitalização de rotinas administrativas relacionadas ao registro de atividades externas, visando padronização, rastreabilidade e eficiência operacional.</sub>
       <br><br>
       <code>Lecom</code> <code>BPMN</code> <code>Processos administrativos</code>
